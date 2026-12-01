@@ -1,0 +1,38 @@
+# Prod profile — PostgreSQL, all secrets from environment variables. Never
+# commit real credentials; this file only names the env vars to set.
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:8080/AI_Tourism_Recomendation
+    driver-class-name: org.postgresql.Driver
+    username: postgres
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+      connection-timeout: 20000
+
+  jpa:
+    show-sql: false
+
+  flyway:
+    clean-disabled: true # never allow flyway:clean against a prod database
+
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+
+logging:
+  level:
+    com.tourism.planner: INFO
+    org.hibernate.SQL: WARN
+
+app:
+  security:
+    api-key: ${APP_API_KEY} # required — no demo fallback in prod
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS} # required — no localhost fallback in prod
+
+management:
+  endpoint:
+    health:
+      show-details: never

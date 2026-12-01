@@ -1,0 +1,15 @@
+{
+  "generatedBy": "DataLoaderRunner (illustrative snapshot — actual DB rows are the source of truth)",
+  "note": "All entries below are indicative/mock data prepared for the prototype, not an official or real-time source.",
+  "destinations": [
+    {
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "isMock": true,
+      "seasonalNote": "Best visited October to March; summers are extremely hot.",
+      "attractionCount": 8,
+      "categoriesPresent": ["HERITAGE", "MUSEUM", "SHOPPING", "FOOD", "NATURE"],
+      "interestTagsPresent": ["HISTORY", "PHOTOGRAPHY", "SHOPPING", "FOOD", "ART_CULTURE"]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿attraction_id,name,city,state,country,category,description,latitude,longitude,tags
+A-1001,Amber Fort,Jaipur,Rajasthan,India,Heritage,"Historic hilltop fort with marble architecture and scenic views.",26.9854,75.8513,"heritage;fort;jaipur"
+A-1002,Hawa Mahal,Jaipur,Rajasthan,India,Landmark,"Palace of winds with iconic lattice windows and city views.",26.9239,75.8267,"landmark;architecture;jaipur"

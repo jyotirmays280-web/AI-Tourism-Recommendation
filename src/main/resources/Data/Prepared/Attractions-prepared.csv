@@ -1,0 +1,9 @@
+destination,name,category,indicative_duration_minutes,accessibility_notes,is_mock
+Jaipur,Amer Fort,HERITAGE,180,"Wheelchair-accessible ramps at main entrance; uneven stone paths in inner courtyards",true
+Jaipur,City Palace,HERITAGE,120,"Not documented",true
+Jaipur,Hawa Mahal,HERITAGE,45,"Ground floor accessible; upper floors via narrow staircases only",true
+Jaipur,Jantar Mantar,MUSEUM,60,"Mostly flat, wheelchair-friendly paths between instruments",true
+Jaipur,Nahargarh Fort,HERITAGE,120,"Steep approach road; limited accessibility for wheelchairs",true
+Jaipur,Johari Bazaar,SHOPPING,90,"Not documented",true
+Jaipur,Chokhi Dhani,FOOD,180,"Ground-level venue, wheelchair-accessible",true
+Jaipur,Jal Mahal,NATURE,30,"Roadside viewing only; flat and accessible",true

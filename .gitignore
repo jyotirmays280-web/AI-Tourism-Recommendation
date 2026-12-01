@@ -1,0 +1,26 @@
+# Java build output
+/target/
+*.class
+*.jar
+
+# Frontend dependencies and build output
+/Frontend/node_modules/
+/Frontend/dist/
+/Frontend/tsconfig.tsbuildinfo
+
+# IDE and editor files
+/.idea/
+*.iml
+/.vscode/
+/Frontend/.vscode/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+**/application-local.*
+*.pem
+*.key
+
+# JVM crash logs
+hs_err_pid*.log
